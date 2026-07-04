@@ -1,0 +1,6 @@
+{
+  "name": "Household Energy Monitor",
+  "description": "Monitor daily household energy consumption, audit appliance costs, plan scheduling adjustments, and receive personalized cost-saving suggestions via Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
